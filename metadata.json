@@ -1,0 +1,8 @@
+{
+  "name": "Hen Mother Cookhouse",
+  "description": "A creative, farm-inspired breakfast and lunch destination in Johns Creek and Alpharetta, GA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
